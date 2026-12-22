@@ -27,15 +27,52 @@ Co-Talk은 **대화에 집중한 커뮤니케이션 플랫폼**입니다. 불필
 - **협업 팀**: 업무나 프로젝트를 위한 효율적인 소통이 필요한 팀
 - **대화 중심 사용자**: 메신저의 복잡한 기능보다 대화 자체에 집중하고 싶은 사용자
 
+## ✨ 주요 기능
+
+- **실시간 채팅**: 1:1·그룹 채팅, 안 읽은 인원 수, 입력 중 표시(설정에서 켜기)
+- **메시지**: 이모지 리액션, 전달, 기기에 저장된 메시지 검색, 링크 미리보기
+- **미디어 공유**: 사진·동영상·파일 전송, 채팅방 미디어 모아보기
+- **친구**: 친구 요청·수락, 숨김, 차단
+- **알림과 보안**: 푸시 알림, 생체 인증 앱 잠금, 서버에 저장되는 메시지 본문 AES-256 암호화
+
+## 📱 다운로드
+
+- [App Store](https://apps.apple.com/kr/app/co-talk/id6758565166)
+
+Android, macOS, Windows도 같은 Flutter 코드베이스로 개발하고 있습니다.
+
+## 🛠 기술 스택
+
+| 영역 | 기술 |
+|------|------|
+| 앱 | Flutter, BLoC, Drift, STOMP |
+| 백엔드 | Java 25, Spring Boot 3.5, WebSocket(STOMP), JPA + QueryDSL |
+| 데이터 | PostgreSQL 16, Redis 7, MinIO |
+| 모니터링 | Prometheus, Grafana, Loki, Zipkin |
+| 배포 | GitHub Actions, Docker Compose (카나리 배포) |
+
+백엔드는 헥사고날 아키텍처, 앱은 클린 아키텍처를 따릅니다.
+
+## 📦 레포지토리
+
+| 레포지토리 | 설명 |
+|------|------|
+| [co-talk](https://github.com/with-co-talk/co-talk) | 백엔드 API·실시간 메시징 서버 |
+| [co-talk-flutter](https://github.com/with-co-talk/co-talk-flutter) | iOS·Android·macOS·Windows 앱 |
+| [co-talk-docs](https://github.com/with-co-talk/co-talk-docs) | 기획·설계·API 문서 |
+
 ## 📚 문서
 
-- [PRD (Product Requirements Document)](https://github.com/with-co-talk/co-talk/blob/main/PRD.md)
+- [문서 사이트](https://with-co-talk.github.io/co-talk-docs/)
+- [PRD (Product Requirements Document)](https://with-co-talk.github.io/co-talk-docs/PRD)
+- [아키텍처](https://with-co-talk.github.io/co-talk-docs/architecture/)
+- [API 문서](https://with-co-talk.github.io/co-talk-docs/api/)
+- [기술 결정 기록](https://with-co-talk.github.io/co-talk-docs/decisions/)
 
 ## 🚀 현재 상태
 
-프로젝트 초기 기획 단계입니다.
+2026년 4월 App Store에 출시해 운영 중입니다.
 
 ---
 
 **Co-Talk** - Meaningful conversations, meaningful connections.
-
